@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+*.bak
+planner-*-backup-*.json
+Planner_Estudio_Fotografico.*
